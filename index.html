@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Device Util</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Device Util</h1>
+    <form id="form" autocomplete="off">
+      <label for="text" class="visually-hidden">Text to hash</label>
+      <input id="text" type="text" placeholder="Type imei/serial" disabled>
+      <button id="submit" type="submit" class="primary" disabled>Submit</button>
+      <button id="clear" type="button">Clear</button>
+    </form>
+
+    <div id="stack" class="stack"></div>
+  </main>
+
+  <template id="card-template">
+    <div class="card">
+      <div class="card-text"></div>
+
+      <div class="card-row">
+        <span class="label">Hash</span>
+        <code data-field="sha256_base64"></code>
+        <button type="button" class="copy">Copy</button>
+      </div>
+      
+      <div class="card-row">
+        <span class="label">Luhn</span>
+        <code data-field="luhn_check"></code>
+      </div>
+    </div>
+  </template>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

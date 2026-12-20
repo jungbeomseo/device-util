@@ -1,0 +1,13 @@
+{
+  "name": "device-util",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "device_util_bg.wasm",
+    "device_util.js"
+  ],
+  "main": "device_util.js",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
